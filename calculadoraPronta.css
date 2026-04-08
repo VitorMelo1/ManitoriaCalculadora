@@ -1,0 +1,157 @@
+/* Calculadora pronta — alinhada ao visual Manitoria */
+
+:root {
+  --bg: #0f1419;
+  --surface: #1c252f;
+  --text: #e8edf2;
+  --muted: #8b9aab;
+  --accent: #3dd68c;
+  --accent-dim: #2a9f66;
+  --border: #2a3542;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --radius: 14px;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(61, 214, 140, 0.1), transparent);
+}
+
+code {
+  font-family: ui-monospace, "Cascadia Code", "Consolas", monospace;
+  font-size: 0.9em;
+  background: var(--surface);
+  padding: 0.12em 0.35em;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.top {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 1rem;
+  text-align: center;
+}
+
+.badge {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+}
+
+.top h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  margin: 0 0 0.65rem;
+}
+
+.lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.lead strong {
+  color: var(--accent);
+}
+
+.wrap {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 0 1.25rem 2rem;
+}
+
+.calc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.calc-display {
+  font-family: ui-monospace, "Cascadia Code", "Consolas", monospace;
+  font-size: 1.65rem;
+  font-weight: 600;
+  text-align: right;
+  padding: 0.85rem 1rem;
+  margin-bottom: 0.85rem;
+  background: #0a0e12;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--accent);
+  min-height: 3.2rem;
+  word-break: break-all;
+}
+
+.calc-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.calc-btn {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 0.85rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.1s;
+}
+
+.calc-btn:hover {
+  filter: brightness(1.12);
+}
+
+.calc-btn:active {
+  transform: scale(0.97);
+}
+
+.calc-btn--op {
+  color: var(--accent);
+  border-color: var(--accent-dim);
+}
+
+.calc-btn--equals {
+  background: var(--accent);
+  color: #0a0e12;
+  border-color: var(--accent);
+}
+
+.calc-btn--wide {
+  grid-column: span 2;
+}
+
+.foot {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 0 1.25rem 2.5rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.foot p {
+  margin: 0;
+}
